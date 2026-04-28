@@ -1,0 +1,24 @@
+﻿@{
+    ViewBag.Title = "Trang Chủ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-subtitle">Hương vị nguyên bản</div>
+        <h1 class="hero-title">
+            Khởi Đầu Ngày Mới <br>
+            <span class="highlight">Hoàn Hảo</span>
+        </h1>
+        <p class="hero-desc">
+            Thưởng thức ly cà phê rang xay nguyên chất trong không gian yên bình, <br>
+            mang đến cho bạn năng lượng tích cực mỗi ngày.
+        </p>
+        <div class="hero-buttons">
+            <a href="@Url.Action("Index", "SanPham")" class="btn-main">
+                Xem Thực Đơn <i class="fa-solid fa-chevron-right"></i>
+            </a>
+            <a href="#" class="btn-outline">KHÁM PHÁ</a>
+        </div>
+    </div>
+</section>

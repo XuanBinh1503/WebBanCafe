@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebBanCafe", "WebBanCafe.csproj", "{F1F7A5F2-8BF0-49FB-98BB-52E44A0ECCB1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F1F7A5F2-8BF0-49FB-98BB-52E44A0ECCB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1F7A5F2-8BF0-49FB-98BB-52E44A0ECCB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1F7A5F2-8BF0-49FB-98BB-52E44A0ECCB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1F7A5F2-8BF0-49FB-98BB-52E44A0ECCB1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0507D466-7EC9-4E83-8259-66F4CC2AD834}
+	EndGlobalSection
+EndGlobal

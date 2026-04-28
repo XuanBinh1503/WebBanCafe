@@ -1,0 +1,35 @@
+﻿@{
+    ViewBag.Title = "Đăng Nhập";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="auth-section">
+    <div class="auth-box">
+        <h2 class="auth-title">Đăng Nhập</h2>
+
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="email">Tài khoản / Email</label>
+                <input type="text" id="email" name="email" class="form-control" placeholder="Nhập email của bạn..." required />
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mật khẩu</label>
+                <input type="password" id="password" name="password" class="form-control" placeholder="Nhập mật khẩu..." required />
+            </div>
+
+            <div class="form-group" style="display: flex; justify-content: space-between; align-items: center; font-size: 14px;">
+                <label style="margin-bottom: 0; display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                    <input type="checkbox" name="remember" /> Nhớ mật khẩu
+                </label>
+                <a href="#" style="color: var(--text-muted);">Quên mật khẩu?</a>
+            </div>
+
+            <button type="submit" class="btn-auth">Đăng Nhập</button>
+        </form>
+
+        <div class="auth-links">
+            Chưa có tài khoản? <a href="@Url.Action("Register", "Account")">Đăng ký ngay</a>
+        </div>
+    </div>
+</section>
